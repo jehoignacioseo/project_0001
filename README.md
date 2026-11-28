@@ -75,6 +75,11 @@ npm run dev
 - 저장소: `data/` JSON 파일 (별도 DB 불필요), 슬라이드 이미지: `public/uploads/`
 - 슬라이드 렌더링: React 템플릿 → `html-to-image`로 브라우저에서 PNG 캡처
 
+## 유튜브 자동화 (얼굴 없는 채널)
+
+인스타 캐러셀 「월 1000만원 버는 유튜브 채널 만드는 법」의 5단계를 `.claude/skills/yt-*` 스킬 6개로 옮겼습니다.
+운영 계획·비용·정책은 `youtube/00-operating-plan.md`, 매일 시작은 `/yt-autopilot`, 현재 상태는 `youtube/STATE.md`.
+
 ## 참고
 
 - 로컬 실행만으로도 ①·②(제작·수정·이미지 다운로드)까지 전부 가능합니다. 자동 발행만 공개 배포가 필요합니다.

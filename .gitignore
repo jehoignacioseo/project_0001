@@ -9,3 +9,14 @@ public/uploads/
 next-env.d.ts
 shorts/work/
 __pycache__/
+
+# youtube automation: generated media stays local, md/json is committed
+youtube/episodes/*/stills/
+youtube/episodes/*/clips/
+youtube/episodes/*/narration/
+youtube/episodes/*/work_assemble/
+youtube/episodes/*/*.mp4
+youtube/episodes/*/*.wav
+youtube/episodes/*/*.mp3
+youtube/episodes/*/shorts/*.mp4
+youtube/research/raw/
